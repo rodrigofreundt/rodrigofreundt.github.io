@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='https://astro.cornell.edu/'>Department of Astronomy, Cornell University</a>
+subtitle: PhD Candidate · <a href='https://astro.cornell.edu/'>Department of Astronomy, Cornell University</a>
 profile:
   align: right
   image: prof_pic_jun_2026.png
@@ -10,7 +10,7 @@ profile:
   more_info: >
     <p>Space Sciences Building 208</p>
     <p>Cornell University</p>
-    <p>122 Sciences DR</p>
+    <p>122 Sciences Dr</p>
     <p>Ithaca, NY 14853</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
@@ -28,10 +28,12 @@ latest_posts:
 ---
 
 
-Hello, my name is Rodrigo and I design and build state-of-the-art instruments to study the early universe and its evolution. 
+Hi, I'm Rodrigo, a PhD candidate at Cornell University working with [Gordon Stacey](https://astro.cornell.edu/gordon-j-stacey) and [Michael Niemack](https://physics.cornell.edu/michael-niemack). I build cryogenic instruments with superconducting detectors to map the early universe at submillimeter wavelengths.
 
-I joined Cornell in Fall 2021 as a PhD student. Since then, I've been working with [Gordon Stacey](https://astro.cornell.edu/gordon-j-stacey) and [Michael Niemack](https://physics.cornell.edu/michael-niemack) on multiple aspects of Prime-cam, a cryogenic modular receiver for [CCAT/FYST](https://www.ccatobservatory.org/). In particular, I've been leading the development of the Epoch of Reionization Spectrometer (EoR-Spec), one of Prime-cam's instrument modules. EoR-Spec is a spectral imager (210 - 420 GHz) intended to obtain tomographic maps of the early universe via Line Intensity Mapping (LIM) of redshifted [C II] 158 μm fine-structure line emission (z ∼ 3.5−8).
+I lead the Epoch of Reionization Spectrometer (EoR-Spec), a spectral imager that pairs a cryogenic scanning Fabry-Pérot interferometer with arrays of microwave kinetic inductance detectors (MKID) to make 3D maps of the universe using line intensity mapping of redshifted [C II] 158 μm emission (210–420 GHz, z ≈ 3.5–8). EoR-Spec is an instrument module for Prime-Cam, a modular receiver for the Fred Young Submillimeter Telescope ([CCAT/FYST](https://www.ccatobservatory.org/)). I designed and integrated Prime-Cam's cryogenic RF wiring harness using flexible stripline, routing high-density readout lines to connect 25,000+ MKID resonators to room-temperature electronics.
 
-I got my undergraduate degree in electronics engineering from the Pontifical Catholic University of Peru (PUCP), where my research focused on radio astronomy instrumentation. Before joining Cornell, I worked for two years as site engineer at the [Atacama Cosmology Telescope (ACT)](https://act.princeton.edu/), a cosmology experiment that was located in northern Chile. 
+Before Cornell, I spent two years as a site engineer at the [Atacama Cosmology Telescope](https://act.princeton.edu/), a cosmology experiment that operated at 17,000 ft in northern Chile. I hold a B.Sc. in Electronics Engineering from the Pontifical Catholic University of Peru (PUCP), where I built a heterogeneous (FPGA/GPU) digital spectrometer.
+
+**Interests:** superconducting detectors · sub-kelvin refrigeration · optomechanical design · mm/sub-mm instrumentation
 
 You can download the latest version of my CV using the link below.
